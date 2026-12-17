@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MK Interiors | Interior Designers & Home Interiors</title>
+  <meta name="description" content="MK Interiors creates beautiful, budget-friendly home interiors, modular kitchens, bedrooms and custom spaces with quality materials and on-time delivery.">
+  <meta name="keywords" content="interior designers, modular kitchen, home interiors, bedroom interiors, office interiors, MK Interiors">
+  <meta name="theme-color" content="#9b1c1f">
+  <meta property="og:title" content="MK Interiors | Thoughtful Home Interiors">
+  <meta property="og:description" content="Interiors designed around the way you live. Explore our services and request a free consultation.">
+  <meta property="og:type" content="website">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--red:#9b1c1f;--red-dark:#741316;--cream:#fbf4e6;--ink:#292321;--muted:#746b65;--white:#fff;--line:rgba(41,35,33,.12);--serif:"Playfair Display",Georgia,serif;--sans:"DM Sans",Arial,sans-serif}
+    *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--cream);color:var(--ink);font-family:var(--sans);line-height:1.65}a{color:inherit;text-decoration:none}img{display:block;width:100%;height:100%;object-fit:cover}button,input,select,textarea{font:inherit}.container{width:min(1160px,calc(100% - 44px));margin:auto}.eyebrow{color:var(--red);font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}.section-head{max-width:650px;margin:0 auto 42px;text-align:center}.section-head h2{margin:9px 0 12px;font:600 clamp(2rem,4vw,3.1rem)/1.15 var(--serif)}.section-head p{margin:0;color:var(--muted)}
+    .site-header{height:78px;position:sticky;top:0;z-index:20;background:rgba(251,244,230,.95);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}.nav-wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font:700 1.45rem var(--serif);color:var(--red);white-space:nowrap}.brand span{color:var(--ink)}.nav-links{display:flex;align-items:center;gap:30px;font-size:.91rem;font-weight:600}.nav-links a{transition:color .2s}.nav-links a:hover{color:var(--red)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:13px 21px;border-radius:3px;background:var(--red);color:white;font-weight:700;font-size:.9rem;border:1px solid var(--red);transition:transform .2s,background .2s}.nav-cta:hover,.btn:hover{background:var(--red-dark);transform:translateY(-2px)}.menu-toggle{display:none;background:none;border:0;color:var(--red);font-size:1.7rem;cursor:pointer}
+    .hero{position:relative;min-height:650px;display:flex;align-items:center;overflow:hidden;background:linear-gradient(90deg,rgba(25,18,16,.78),rgba(25,18,16,.27)),url("https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2000&q=85") center/cover no-repeat;color:white}.hero-content{max-width:700px;padding:100px 0}.hero .eyebrow{color:#f0c9a9}.hero h1{font:600 clamp(2.8rem,6.4vw,5.3rem)/1.08 var(--serif);letter-spacing:-.025em;margin:17px 0 22px}.hero p{max-width:560px;color:rgba(255,255,255,.88);font-size:1.08rem;margin:0 0 32px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn-light{background:transparent;border-color:rgba(255,255,255,.75)}.btn-light:hover{background:white;color:var(--red);border-color:white}.hero-note{margin-top:55px;color:rgba(255,255,255,.8);font-size:.82rem;letter-spacing:.04em}
+    section{padding:94px 0}.services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:17px}.service-card{background:#fffdf8;padding:27px 23px;border:1px solid rgba(41,35,33,.07);min-height:185px;transition:transform .25s,box-shadow .25s}.service-card:hover{transform:translateY(-5px);box-shadow:0 14px 30px rgba(60,35,20,.08)}.service-icon{width:44px;height:44px;display:grid;place-items:center;background:#f6e6dc;color:var(--red);border-radius:50%;font-size:1.25rem;margin-bottom:18px}.service-card h3{font:600 1.2rem var(--serif);margin:0 0 7px}.service-card p{font-size:.88rem;color:var(--muted);margin:0}
+    .portfolio{background:#fffdf8}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-item{position:relative;height:290px;overflow:hidden;background:#e7ddd0}.gallery-item img{transition:transform .55s}.gallery-item:hover img{transform:scale(1.06)}.gallery-item:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.65))}.gallery-label{position:absolute;z-index:1;left:22px;bottom:18px;color:white;font:600 1.25rem var(--serif)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-photo{height:490px;position:relative}.about-photo img{object-position:center}.about-copy h2{font:600 clamp(2.2rem,4vw,3.2rem)/1.15 var(--serif);margin:10px 0 20px}.about-copy p{color:var(--muted);margin:0 0 18px}.features{display:grid;grid-template-columns:1fr 1fr;gap:13px 20px;margin:26px 0 30px}.feature{display:flex;gap:10px;align-items:center;font-weight:600;font-size:.91rem}.check{color:var(--red);font-weight:700}
+    .testimonials{background:var(--red);color:white}.testimonials .eyebrow{color:#f0c9a9}.testimonials .section-head p{color:rgba(255,255,255,.75)}.testimonials .section-head h2{color:white}.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.review{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);padding:27px}.stars{color:#f5ce83;letter-spacing:.12em}.review blockquote{margin:16px 0 22px;color:rgba(255,255,255,.9);font:italic 1.04rem/1.65 var(--serif)}.review strong{display:block}.review small{color:rgba(255,255,255,.65)}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}.contact-copy h2{font:600 clamp(2.2rem,4vw,3.1rem)/1.15 var(--serif);margin:10px 0 18px}.contact-copy p{color:var(--muted)}.email-link{display:inline-block;color:var(--red);font-weight:700;margin:15px 0 22px;overflow-wrap:anywhere}.contact-form{background:#fffdf8;padding:32px;border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr;gap:17px}.field{display:flex;flex-direction:column;gap:7px}.field.full{grid-column:1/-1}.field label{font-size:.84rem;font-weight:700}.field input,.field select,.field textarea{width:100%;padding:13px 14px;border:1px solid #ddd2c4;background:white;color:var(--ink);border-radius:2px;outline:none}.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--red)}.field textarea{min-height:120px;resize:vertical}.form-note{grid-column:1/-1;color:var(--muted);font-size:.78rem;margin:0}.contact-form button{justify-self:start;cursor:pointer}
+    footer{background:#251d1b;color:white;padding:30px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}.footer-brand{font:600 1.3rem var(--serif)}footer p{margin:4px 0 0;color:rgba(255,255,255,.6);font-size:.82rem}footer a{color:#f2c7ad;font-size:.9rem}
+    .floating-email{position:fixed;right:22px;bottom:22px;z-index:30;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--red);color:white;box-shadow:0 8px 25px rgba(80,20,20,.3);transition:transform .2s}.floating-email:hover{transform:translateY(-4px) scale(1.04)}.floating-email svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+    @media(max-width:900px){.services-grid{grid-template-columns:repeat(2,1fr)}.about-grid,.contact-grid{gap:38px}.gallery-item{height:240px}}
+    @media(max-width:700px){.container{width:min(100% - 34px,560px)}.site-header{height:70px}.menu-toggle{display:block}.nav-links{display:none;position:absolute;top:69px;left:0;right:0;background:var(--cream);padding:18px 24px 24px;flex-direction:column;align-items:stretch;gap:16px;border-bottom:1px solid var(--line)}.nav-links.open{display:flex}.nav-links .nav-cta{text-align:center}.hero{min-height:590px;background-position:58% center}.hero-content{padding:80px 0}.hero h1{font-size:clamp(2.6rem,12vw,4rem)}section{padding:72px 0}.services-grid{gap:12px}.service-card{padding:21px 17px;min-height:175px}.gallery{grid-template-columns:repeat(2,1fr);gap:11px}.gallery-item{height:205px}.gallery-label{left:14px;bottom:12px;font-size:1.05rem}.about-grid,.contact-grid{grid-template-columns:1fr}.about-photo{height:330px;order:2}.about-copy{order:1}.reviews{grid-template-columns:1fr}.contact-form{padding:22px;grid-template-columns:1fr}.field.full,.form-note{grid-column:auto}.footer-inner{align-items:flex-start;flex-direction:column}.floating-email{right:16px;bottom:16px}}
+    @media(max-width:390px){.services-grid{grid-template-columns:1fr 1fr}.service-card h3{font-size:1.05rem}.gallery-item{height:170px}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*:before,*:after{transition:none!important;animation:none!important}}
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="MK Interiors home">MK <span>Interiors</span></a>
+      <button class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navigation">☰</button>
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#about">About</a><a href="#contact">Contact</a>
+        <a class="nav-cta" href="#contact">Get a free quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container"><div class="hero-content">
+        <div class="eyebrow">Thoughtful spaces. Beautiful living.</div>
+        <h1>Interiors designed around the way you live</h1>
+        <p>From everyday essentials to the finishing touches, we create warm, functional spaces that feel unmistakably yours.</p>
+        <div class="hero-actions">
+          <a class="btn" href="#contact">Get a free quote <span aria-hidden="true">→</span></a>
+          <a class="btn btn-light" href="mailto:Supportmkinteriors.in@gmail.com">Email us</a>
+        </div>
+        <div class="hero-note">PERSONALISED DESIGN &nbsp;·&nbsp; QUALITY MATERIALS &nbsp;·&nbsp; MADE FOR YOU</div>
+      </div></div>
+    </section>
+
+    <section id="services">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">What we do</div><h2>Spaces for every part of life</h2><p>Considered design, practical details and a finish that feels like home.</p></div>
+        <div class="services-grid">
+          <article class="service-card"><div class="service-icon" aria-hidden="true">⌂</div><h3>Modular Kitchen</h3><p>Smart layouts, thoughtful storage and beautiful finishes.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">☾</div><h3>Bedroom Interiors</h3><p>Calm, comfortable retreats designed around you.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">▦</div><h3>Full Home Interiors</h3><p>A cohesive look that brings every room together.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">⌘</div><h3>Office Interiors</h3><p>Productive, welcoming spaces for better workdays.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">▤</div><h3>Living &amp; Dining</h3><p>Inviting spaces made for gathering and unwinding.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">✧</div><h3>Pooja Rooms</h3><p>Peaceful corners with thoughtful detailing.</p></article>
+          <article class="service-card"><div class="service-icon" aria-hidden="true">✎</div><h3>Custom Work</h3><p>Made-to-measure ideas for your unique needs.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="portfolio" id="portfolio">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Selected inspiration</div><h2>A look at what’s possible</h2><p>Explore a few ideas across the home. Every space can be tailored to your taste and budget.</p></div>
+        <div class="gallery">
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=900&q=80" alt="Contemporary modular kitchen with warm wood cabinetry"><div class="gallery-label">Modular Kitchen</div></article>
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1616594039964-ae9021a400a0?auto=format&fit=crop&w=900&q=80" alt="Serene modern bedroom with soft neutral tones"><div class="gallery-label">Bedroom</div></article>
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80" alt="Elegant living room with comfortable contemporary furniture"><div class="gallery-label">Living Room</div></article>
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=80" alt="Bright and organised home office workspace"><div class="gallery-label">Home Office</div></article>
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=900&q=80" alt="Minimal contemporary interior with built-in storage inspiration"><div class="gallery-label">Wardrobe &amp; Storage</div></article>
+          <article class="gallery-item"><img loading="lazy" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80" alt="Warm dining area connected to an open-plan home"><div class="gallery-label">Dining Area</div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="container about-grid">
+        <div class="about-photo"><img loading="lazy" src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1100&q=85" alt="Tastefully styled modern home interior"></div>
+        <div class="about-copy"><div class="eyebrow">A little about us</div><h2>Good design should feel good to live in.</h2>
+          <p>At MK Interiors, we believe your space should reflect your lifestyle, your priorities and your personality. We bring together practical planning, thoughtful design and quality materials to create interiors you’ll love coming home to.</p>
+          <p>From your first conversation to the final details, we keep the process clear and collaborative. Enjoy a free consultation, budget-friendly design options and a commitment to on-time delivery.</p>
+          <div class="features"><div class="feature"><span class="check">✓</span> Quality materials</div><div class="feature"><span class="check">✓</span> Free consultation</div><div class="feature"><span class="check">✓</span> Budget-friendly ideas</div><div class="feature"><span class="check">✓</span> On-time delivery</div></div>
+          <a class="btn" href="#contact">Let’s plan your space →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="section-head"><div class="eyebrow">Kind words</div><h2>Made with care, loved at home</h2><p>A few sample reviews to show how customer feedback can appear here.</p></div>
+        <div class="reviews">
+          <article class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“The team understood what we needed and made our home feel warm, practical and beautiful. The process was smooth from start to finish.”</blockquote><strong>Priya R.</strong><small>Home interiors</small></article>
+          <article class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Our new kitchen looks lovely and has so much more useful storage. The design made great use of the space we had.”</blockquote><strong>Arun K.</strong><small>Modular kitchen</small></article>
+          <article class="review"><div class="stars" aria-label="5 out of 5 stars">★★★★★</div><blockquote>“Thoughtful suggestions, clear communication and a finish that matched our expectations. We’re very happy with the result.”</blockquote><strong>Meena S.</strong><small>Bedroom interiors</small></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy"><div class="eyebrow">Start a conversation</div><h2>Let’s create a space you’ll love.</h2><p>Tell us a little about your project. We’ll be happy to hear your ideas and help you take the next step.</p>
+          <div class="eyebrow">Write to us</div><a class="email-link" href="mailto:Supportmkinteriors.in@gmail.com">Supportmkinteriors.in@gmail.com</a><br>
+          <a class="btn" href="mailto:Supportmkinteriors.in@gmail.com">Email us →</a>
+        </div>
+        <form class="contact-form" id="enquiry-form">
+          <div class="field"><label for="name">Your name</label><input id="name" name="name" autocomplete="name" placeholder="Enter your name" required></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="Your contact number" required></div>
+          <div class="field full"><label for="service">Service you're interested in</label><select id="service" name="service" required><option value="">Choose a service</option><option>Modular Kitchen</option><option>Bedroom Interiors</option><option>Full Home Interiors</option><option>Office Interiors</option><option>Living &amp; Dining</option><option>Pooja Rooms</option><option>Custom Work</option><option>Not sure yet</option></select></div>
+          <div class="field full"><label for="message">Tell us about your project</label><textarea id="message" name="message" placeholder="Share your ideas, requirements or budget..." required></textarea></div>
+          <p class="form-note">Submitting opens your email app with your enquiry ready to send to MK Interiors.</p>
+          <button class="btn" type="submit">Send enquiry →</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="container footer-inner"><div><div class="footer-brand">MK Interiors</div><p>Thoughtful spaces. Beautiful living.</p></div><div><a href="mailto:Supportmkinteriors.in@gmail.com">Supportmkinteriors.in@gmail.com</a><p>© <span id="year"></span> MK Interiors. All rights reserved.</p></div></div></footer>
+
+  <a class="floating-email" href="mailto:Supportmkinteriors.in@gmail.com" aria-label="Email MK Interiors">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3 7 9 6 9-6"></path></svg>
+  </a>
+  <script>
+    const menuButton=document.querySelector('.menu-toggle');
+    const nav=document.querySelector('.nav-links');
+    menuButton.addEventListener('click',()=>{const open=nav.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open));menuButton.setAttribute('aria-label',open?'Close navigation menu':'Open navigation menu');menuButton.textContent=open?'×':'☰';});
+    nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');menuButton.setAttribute('aria-expanded','false');menuButton.setAttribute('aria-label','Open navigation menu');menuButton.textContent='☰';}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('enquiry-form').addEventListener('submit',event=>{
+      event.preventDefault();
+      const form=new FormData(event.currentTarget);
+      const subject=encodeURIComponent('Website enquiry - '+form.get('service'));
+      const body=encodeURIComponent('Name: '+form.get('name')+'\nPhone: '+form.get('phone')+'\nService: '+form.get('service')+'\n\nMessage:\n'+form.get('message'));
+      window.location.href='mailto:Supportmkinteriors.in@gmail.com?subject='+subject+'&body='+body;
+    });
+  </script>
+</body>
+</html>
